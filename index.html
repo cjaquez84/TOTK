@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3734">
+<meta name="description" content="A companion for Tears of the Kingdom. Follow the quest route, check off shrines, find coordinates and watch timestamped walkthroughs.">
+<title>Tears of the Kingdom · Hyrule Field Guide</title>
+<link rel="icon" href="compass.svg" type="image/svg+xml">
+<link rel="preload" href="sky.webp" as="image">
+<link rel="stylesheet" href="guide.css">
+<script defer src="films.js"></script>
+<script defer src="world.js"></script>
+<script defer src="route.js"></script>
+<script defer src="figures.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to guide</a>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="compass.svg" alt=""><span>Hyrule <i>Field Guide</i></span></a>
+<nav id="tabs" aria-label="Guide sections"></nav>
+<div class="tools" id="tools"></div>
+</div></header>
+<div id="warning" hidden></div>
+<section id="hero" aria-label="Guide cover"></section>
+<main class="wrap" tabindex="-1" id="main"><noscript>Enable JavaScript to use checklists, maps and chapters.</noscript></main>
+<footer class="wrap"><span>Unofficial fan guide · Game and characters © Nintendo</span><button data-action="sources">References &amp; credits</button><button data-action="saves">Progress &amp; backups</button></footer>
+<dialog id="pop" aria-labelledby="pop-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input id="restore" type="file" accept=".json,application/json" hidden>
+</body></html>
